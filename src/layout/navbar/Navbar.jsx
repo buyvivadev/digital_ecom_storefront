@@ -23,9 +23,9 @@ const Navbar = async ({ globalSetting }) => {
   const logo = (
     <Link href="/" className="flex flex-shrink-0 items-center">
       <img
-        /* className="h-11 w-auto rounded-xl bg-[#ffffff] p-1" */
+        /* className="h-11 w-auto rounded-xl bg-[#ffffff] px-3 py-2" */
         className="h-11 w-auto rounded-xl p-1"
-        src={globalSetting?.logo || '/logo/globe.png'}
+        src={globalSetting?.logo || '/logo/default-logo.png'}
         alt={globalSetting?.company_name || globalSetting?.shop_name || 'Shop'}
       />
     </Link>

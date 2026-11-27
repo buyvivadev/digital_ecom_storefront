@@ -81,7 +81,7 @@ const InvoicePDF = ({ data, globalSetting }) => {
 
   // react-pdf can only draw PNG/JPG: use the uploaded logo when it is one, otherwise the built-in one
   const uploadedLogo = globalSetting?.logo
-  const pdfLogo = /\.(png|jpe?g)(\?|$)/i.test(uploadedLogo || '') ? uploadedLogo : '/logo/globe.png'
+  const pdfLogo = /\.(png|jpe?g)(\?|$)/i.test(uploadedLogo || '') ? uploadedLogo : '/logo/default-logo.png'
 
   const getNumberTwo = (num) => (!num ? '0.00' : Number(num).toFixed(2))
 
@@ -93,7 +93,7 @@ const InvoicePDF = ({ data, globalSetting }) => {
           <ThaiText style={tw('text-xl font-bold text-[#8BBB92]')}>ใบเสร็จรับเงิน</ThaiText>
 
           <View style={tw('text-right')}>
-            <Image src={pdfLogo} style={tw('w-28 h-12 mb-1')} />
+            <Image src={pdfLogo} style={[tw('w-40 h-12 mb-1'), { objectFit: 'contain', objectPosition: 'right' }]} />
             {/* <ThaiText style={tw('text-base font-bold')}>{globalSetting?.company_name}</ThaiText> */}
           </View>
         </View>

@@ -49,7 +49,7 @@ const Invoice = ({ data, printRef, globalSetting }) => {
 
         <div className="sm:text-right">
           <Link href="/" className="inline-block">
-            <Image width={110} height={40} src={globalSetting?.logo || '/logo/globe.png'} alt="logo" className="h-12 w-auto rounded-lg bg-[#ffffff] p-1" />
+            <Image width={190} height={41} src={globalSetting?.logo || '/logo/default-logo.png'} alt="logo" className="h-12 w-auto rounded-lg bg-[#ffffff] p-1" />
           </Link>
           <p className="mt-2 text-sm leading-6 text-gray-400">
             {show(globalSetting?.contact)}

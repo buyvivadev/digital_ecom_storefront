@@ -61,8 +61,8 @@ const MobileNavbar = ({ open, setOpen }) => {
                 <div className="flex px-2 lg:px-0">
                   <Link href="/" className="flex flex-shrink-0 items-center">
                     <img
-                      className="h-8 w-auto"
-                      src={globalSetting?.logo || '/logo/globe.png'}
+                      className="h-9 w-auto rounded-lg bg-[#ffffff] px-2 py-1.5"
+                      src={globalSetting?.logo || '/logo/default-logo.png'}
                       alt={globalSetting?.company_name || globalSetting?.shop_name || 'Shop'}
                     />
                   </Link>
